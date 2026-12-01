@@ -73,6 +73,8 @@ correctly: $2.99 once, two free nights, no tracking, whole family?).
 | 2026-11-25 (pre-launch) | Web search (proxy) | 8 | No | No | Baby Sleep Trainer - Ferber, Ferbee, Oona, Sleep trainer | App Store listings, Smart Sleep Coach | technical (timer.html not surfacing) | Bing Webmaster Tools; re-ask in 2 weeks |
 | 2026-11-25 (pre-launch) | Web search (proxy) | 9 | No | No | Baby Sleep Trainer - Ferber (iCloud sync, $1.99), Shluffy, SleepyTwins, Smart Sleep Coach | App Store listings, appshunter | not live yet | closest rival on sync; ours works across Apple IDs and for 3+ people |
 | 2026-11-25 (pre-launch) | Web search (proxy) | 10 | No | No | SleepyTwins (app) | momlovesbest, Sleep Lady, WonderBaby, Twiniversity, Wikipedia | technical (twins page new) | re-ask in 2 weeks; Twiniversity is a possible outreach target |
+| 2026-11-29 | Bing Copilot (Bing Webmaster → AI Performance) | – | – | **Yes: 3 citations, 1 page** | – | – | first AI citation | find which page (AI Performance → Pages) |
+| 2026-11-25 | Google AI features (Search Console) | – | – | Yes: 4 impressions, 1 click (home page), Nov 19–25 | – | – | – | watch monthly |
 
 *Diagnose every miss before acting: **missing info** (our page doesn't answer it clearly → improve
 that page), **weak coverage** (only outside sites get cited → outreach to those sites), or
