@@ -61,7 +61,7 @@ All the wording is ready in `docs/LAUNCH_COPY.md`.
 
 ## Every month
 
-- [ ] Search Console and Bing: pages indexed, searches with "timer", "chart", "app"
+- [ ] Search Console and Bing: pages indexed, searches with "timer", "chart", "app" (running log and next steps: `docs/SEO.md`)
 - [ ] App Store Connect: downloads by source (search, browse, web), conversion rate
 - [ ] RevenueCat: share of downloads that buy
 - [ ] AI answers: the two-weekly check in `docs/AI_VISIBILITY.md` (or at least: ask ChatGPT, Claude and Perplexity "is there an app for the Ferber method?" and note whether Check In shows up)
